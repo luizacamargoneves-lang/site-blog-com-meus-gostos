@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Grimório do Gato Bruxo</title>
+    <!-- Tailwind CSS para um visual ultra-moderno e responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fontes do Google para um estilo místico -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {seu jeito mudando para o tema de gatos bruxos com preto e vermelho 
+                extend: {
+                    fontFamily: {
+                        mystic: ['Cinzel', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 4s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilos e animações customizadas */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(1deg); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        body {
+            background-color: #050505;
+            background-image: radial-gradient(circle at 50% 50%, #150505 0%, #050505 100%);
+            transition: background-color 0.5s ease, background-image 0.5s ease;
+        }
+        /* Tema de Eclipse Solar (Claro alternativo) */
+        body.solar-eclipse {
+            background-color: #f5f2eb;
+            background-image: radial-gradient(circle at 50% 50%, #fffbf4 0%, #ede6d9 100%);
+        }
+        /* Efeito de neon vermelho mágico */
+        .glow-red {
+            box-shadow: 0 0 15px rgba
